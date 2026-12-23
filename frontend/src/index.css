@@ -1,0 +1,61 @@
+
+@import "tailwindcss";
+
+/* =================================
+   WORKSPHERE - PARKNEX AI BRANDING
+================================= */
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+
+  /* Brand colors */
+  --color-primary: #08C96B;
+  --color-primary-dark: #00A94F;
+  --color-mint: #EAF8F0;
+  --color-soft-green: #CDEBD9;
+
+  /* Background colors */
+  --color-background: #F8FAF8;
+  --color-surface: #FFFFFF;
+
+  /* Text colors */
+  --color-heading: #171A18;
+  --color-text: #454D47;
+  --color-muted: #788179;
+
+  /* Borders */
+  --color-border: #DDEBE1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-heading);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
